@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../estilos/estilos_quiz_med_dif.css">
+    <title>Quiz- Difícil</title>
+
+
+</head>
+<body>
+    <!-- custom popup -->
+  <div id="popup-overlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:9999; align-items:center; justify-content:center;">
+    <div style="background:#fff; border-radius:16px; padding:32px 28px; max-width:420px; width:90%; text-align:center; box-shadow:0 24px 48px rgba(0,0,0,0.2);">
+      <img id="reward-image" src="" alt="Recompensa" style="display:none; width:100%; max-width:220px; margin:0 auto 14px; border-radius:14px; object-fit:cover;">
+      <p id="popup-title" style="margin:0 0 8px; font-size:1.2rem; font-weight:700; color:#111827;">Parabéns Ganhaste!! </p>
+      <p id="popup-message" style="margin:0 0 24px; font-size:0.95rem; color:#6b7280; line-height:1.5;">Terminaste o quiz com 0 erro(s) de 7</p>
+      <p id="reward-text" style="display:none; margin:-8px 0 20px; font-size:0.9rem; font-weight:700; color:#7c3aed;"></p>
+      <button id="popup-btn" style="padding:12px 32px; background:#2563eb; color:#fff; border:none; border-radius:999px; font-size:1rem; font-weight:600; cursor:pointer;">Continuar</button>
+      <button id="popup-secondary-btn" style="display:none; margin-top:12px; padding:12px 32px; background:#10b981; color:#fff; border:none; border-radius:999px; font-size:1rem; font-weight:600; cursor:pointer;">Reiniciar</button>
+    </div>
+  </div>
+
+    <a href="../menu_quizes.html" class="button-voltar">Voltar</a>  
+    <div class="score-badge">Erros: <span class="score-count">0</span> / 4</div>
+    <div class="quiz-wrapper">
+      
+      <!-- PERGUNTA 1 -->
+      <section class="question" data-correct="A" data-feedback-correct="Correto! Sabias que até mesmo ovos de dinossauros terrestres são encontrados perto do mar e rios" data-feedback-wrong="">
+        <h1>Qual é o nome da praia perto da qual foram encontrados cerca de 100 ovos de dinossauro?</h1>
+        <div class="question-image question-image_problema1 ">
+          <img src="../img/praia.png" alt="praia">
+        </div>          
+                            
+        <div class="options-grid">
+
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="A">A: Praia de Paimogo</button>
+          </article>
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="B">B: Praia da Areia Branca</button>
+          </article>
+
+           <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="C">C: Praia da Consolação</button>
+          </article>
+        
+        </div>
+      </section>
+
+      <!-- PERGUNTA 2 -->
+      <section class="question" data-correct="C" data-feedback-correct="Correto!  Correto! Sabias que o Miragaia longicollum tinha mais vertebras no pescoço ('17') do que uma girafa ('7')? " data-feedback-wrong="">
+        <h1>Quantas vértebras tem o <em>Miragaia longicollum no pescoço</em>?</h1>
+        <div class = "question-image">
+          <img src="../img/miragaia.png" alt="Miragaia">
+        </div>
+        <div class="options-grid options-text-only">
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="A">A: 12</button>
+          </article>
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="B">B: 15</button>
+          </article>
+        
+           <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="C">C: 17</button>
+          </article>
+        
+        </div>
+
+     </section>
+
+        <!-- PERGUNTA 3 -->
+      <section class="question" data-correct="B" data-feedback-correct="Correto! Sabias que foi a primeira espécie de pterossauro descoberta e descrita exclusivamente em Portugal?" data-feedback-wrong="">
+        <h1>O <em>Lusognathus almadrava</em> é um dinossauro?</h1>
+        <div class = "question-image">
+          <img src="../img/Lusognathus Almadrava.png" alt="Lusognathus Almadrava">
+        </div>
+        <div class="options-grid options-text-only">
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="A">A: Sim</button>
+          </article>
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="B">B: Não</button>
+          </article>
+        
+           <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="C">C: Talvez</button>
+          </article>
+        </div>
+      </section>
+
+        <!-- PERGUNTA 4 -->
+      <section class="question" data-correct="B" data-feedback-correct="Correto! Sabias que os Belemites são parecidos com as lulas da atualidade?" data-feedback-wrong="">
+        <h1>Qual era a dieta dos <em>Ictiossauros</em>?</h1>
+        <div class = "question-image">
+          <img src="../img/ictiosa.png" alt="Ictiossauros">
+        </div>
+        
+        <div class="options-grid options-text-only">
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="A">A: Trilobitas </button>
+          </article>
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="B">B: Belemnites e Amonites </button>
+          </article>
+        
+           <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="C">C: Algas</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- PERGUNTA 5 -->
+      <section class="question" data-correct="A" data-feedback-correct="Correto! Sabias que o Gadusaurus aqualigneus era também muito parecido com os peixes espada da atualidade?" data-feedback-wrong="">
+        <h1>Qual destes é o réptil marinho mais parecido com um Golfinho?</h1>
+      
+        <div class="options-grid options-text-only">
+          
+          <article class="option-card">
+            <div class="option-image">
+              <img src="../img/ictiosa.png" alt="Ictiossauros"></div>
+            <button type="button" class="answer-button" data-choice="A"><em>A: Gadusaurus aqualigneus</em></button>
+          </article>
+          
+          <article class="option-card">
+            <div class="option-image"><img src="../img/plesio.png" alt="Plesiossauros"></div>
+            <button type="button" class="answer-button" data-choice="B"><em>B: Plesiopharos moelensis</em></button>
+          </article>
+        
+           <article class="option-card">
+            <div class="option-image"><img src="../img/moso.png" alt="Mosassauros"></div>
+            <button type="button" class="answer-button" data-choice="C"><em>C: Mosassauros hoffmannii </em></button>
+          </article>
+        </div>
+      </section>
+
+      <!-- PERGUNTA 6 -->
+      <section class="question" data-correct="C" data-feedback-correct="Correto! Sabias que os Ceratossauros eram nômades?" data-feedback-wrong="">
+        <h1>Em que outro continente foi encontrado o <em>Ceratossauros dentisulcatus</em>?</h1>
+        <div class = "question-image">
+          <img src="../img/cerato.png" alt="Ceratossauros">
+        </div>
+        <div class="options-grid options-text-only">
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="A">A: Ásia</button>
+          </article>
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="B">B: América do Sul</button>
+          </article>
+        
+           <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="C">C: América do Norte</button>
+          </article>
+        </div>
+      </section> 
+      
+      <!-- PERGUNTA 7 -->
+      <section class="question" data-correct="A" data-feedback-correct="Correto! Sabias que as galinhas atuais tambem engolem pedras para ajudar na digestão?" data-feedback-wrong="">
+        <h1>Porque é que a maioria dos dinossauros engoliam pedras?</h1>
+        <div class = "question-image">
+          <img src="../img/lourinhanosaurus.png" alt="Lourinhanosaurus">
+        </div>
+        <div class="options-grid options-text-only">
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="A">A: Ajudar na digestão</button>
+          </article>
+          
+          <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="B">B: Dieta </button>
+          </article>
+        
+           <article class="option-card text-only">
+            <button type="button" class="answer-button" data-choice="C">C: Confundiam com ervas</button>
+          </article>
+        </div>
+      </section>
+    </div>
+
+     
+<script>
+  let wrongCount = 0;
+  let answeredCount = 0;
+  const totalQuestions = document.querySelectorAll('.question').length;
+  const wrongCountDisplay = document.querySelector('.score-count');
+
+  const overlay = document.getElementById('popup-overlay');
+  const popupTitle = document.getElementById('popup-title');
+  const popupMessage = document.getElementById('popup-message');
+  const popupBtn = document.getElementById('popup-btn');
+  const popupSecondaryBtn = document.getElementById('popup-secondary-btn');
+  const rewardImage = document.getElementById('reward-image');
+  const rewardText = document.getElementById('reward-text');
+
+  function showPopup(title, message, onClose, secondaryConfig, rewardConfig) {
+    popupTitle.textContent = title;
+    popupMessage.textContent = message;
+    popupBtn.textContent = secondaryConfig?.primaryText || 'Continuar';
+    popupBtn.onclick = () => {
+      overlay.style.display = 'none';
+      if (onClose) onClose();
+    };
+
+    if (secondaryConfig) {
+      popupSecondaryBtn.textContent = secondaryConfig.secondaryText;
+      popupSecondaryBtn.style.display = 'inline-block';
+      popupSecondaryBtn.onclick = () => {
+        overlay.style.display = 'none';
+        if (secondaryConfig.secondaryAction) secondaryConfig.secondaryAction();
+      };
+    } else {
+      popupSecondaryBtn.style.display = 'none';
+      popupSecondaryBtn.onclick = null;
+    }
+
+    if (rewardConfig) {
+      rewardImage.src = rewardConfig.image;
+      rewardImage.alt = `Recompensa ${rewardConfig.rarity}`;
+      rewardImage.className = rewardConfig.rarity;
+      rewardImage.style.display = 'block';
+      rewardText.style.display = 'block';
+    } else {
+      rewardImage.removeAttribute('src');
+      rewardImage.style.display = 'none';
+      rewardText.style.display = 'none';
+    }
+
+    overlay.style.display = 'flex';
+  }
+
+  function getRewardImage() {
+    const rewards = {
+      comum: ['../img/cartões/comum1.png', '../img/cartões/comum2.png', '../img/cartões/comum3.png', '../img/cartões/comum5.png', '../img/cartões/comum6.png'],
+      raro: ['../img/cartões/raro1.png', '../img/cartões/raro2.png', '../img/cartões/raro3.png', '../img/cartões/raro4.png'],
+      epico: ['../img/cartões/epico1.png', '../img/cartões/epico2.png', '../img/cartões/epico3.png'],
+      lendario: ['../img/cartões/lendario1.png', '../img/cartões/lendario2.png']
+    };
+
+    const roll = Math.random() * 100;
+    let rarity = 'comum';
+
+    if (roll < 50) {
+      rarity = 'comum';
+    } else if (roll < 85) {
+      rarity = 'raro';
+    } else if (roll < 95) {
+      rarity = 'epico';
+    } else {
+      rarity = 'lendario';
+    }
+
+    const pool = rewards[rarity];
+    return {
+      rarity,
+      image: pool[Math.floor(Math.random() * pool.length)]
+    };
+  }
+
+  function restartQuiz() {
+    window.location.href = 'quiz_dif.html';
+  }
+
+  function goToMenu() {
+    window.location.href = '../menu_quizes.html';
+  }
+
+  function finishQuiz() {
+  setTimeout(() => {
+    // Reaching this point always means the quiz was passed — the 4-error
+    // game-over popup intercepts anything worse before finishQuiz can run.
+    localStorage.setItem('quiz_dif_passed', '1');
+    localStorage.removeItem('quiz_easy_passed');
+    localStorage.removeItem('quiz_med_passed');
+
+    const reward = getRewardImage();
+    showPopup(
+      '🏆 Parabéns Terminaste!!',
+      `Terminaste o quiz com ${wrongCount} erro(s) de ${totalQuestions} perguntas.`,
+      () => goToMenu(),
+      null,
+      reward
+    );
+  }, 300);
+}
+  window.addEventListener('load', () => {
+    const firstQuestion = document.querySelector('.question');
+    if (firstQuestion) {
+      firstQuestion.scrollIntoView({ behavior: 'auto', block: 'center' });
+    }
+  });
+  function scrollToNextQuestion(currentQuestion) {
+    const next = currentQuestion.nextElementSibling;
+    if (next && next.classList.contains('question')) {
+      next.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  document.querySelectorAll('.question').forEach((question) => {
+    const correct = question.dataset.correct;
+    const feedbackCorrect = question.dataset.feedbackCorrect || 'Correto!';
+    const feedbackWrong = 'Opah, erraste.';
+    const buttons = question.querySelectorAll('.answer-button');
+    let answered = false;
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', (event) => {
+        event.stopPropagation();
+        if (answered) return;
+        answered = true;
+        answeredCount += 1;
+
+        const choice = button.dataset.choice;
+        const isCorrect = choice === correct;
+
+        question.querySelectorAll('.option-card').forEach(c => c.classList.remove('correct', 'wrong'));
+        button.closest('.option-card').classList.add(isCorrect ? 'correct' : 'wrong');
+        buttons.forEach(btn => btn.disabled = true);
+
+        if (!isCorrect) {
+          wrongCount += 1;
+          wrongCountDisplay.textContent = wrongCount;
+        }
+
+        scrollToNextQuestion(question);
+        setTimeout(() => {
+          if (!isCorrect && wrongCount === 4) {
+            showPopup(
+              '🚨 4 Erros!',
+              'Ficaste com 4 erros. Queres reiniciar ou voltar ao menu?',
+              goToMenu,
+              {
+                primaryText: 'Menu',
+                secondaryText: 'Reiniciar',
+                secondaryAction: restartQuiz
+              }
+            );
+            return;
+          }
+
+          const correctAnswerText = Array.from(buttons).find((btn) => btn.dataset.choice === correct)?.textContent.replace(/\s+/g, ' ').trim() || `a opção ${correct}`;
+
+          showPopup(
+            isCorrect ? '✅ Correto!' : '❌ Errado!',
+            isCorrect ? feedbackCorrect : `${feedbackWrong} A resposta correta é: ${correctAnswerText}.`,
+            () => { if (answeredCount === totalQuestions) finishQuiz(); }
+          );
+        }, 300);
+      });
+
+      const card = button.closest('.option-card');
+      if (card) card.addEventListener('click', () => button.click());
+    });
+  });
+</script>
+  
+</body>
+</html>

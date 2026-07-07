@@ -1,0 +1,283 @@
+  :root {
+    color-scheme: light;
+    color: #111827;
+    background: #f9fafb;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --border: rgba(148,163,184,0.35);
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --shadow: 0 20px 40px rgba(15,23,42,0.08);
+    --option-height: 120px;
+    --answer-height: 44px;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    font-family: "Dosis", sans-serif;
+  }
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 100px 0 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    position: relative;
+    background: transparent;
+}
+
+body::before {
+    content: "";
+    position: fixed !important;
+    top: -10px;
+    bottom: -10px;
+   
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/pranchetas/Prancheta_roxa.png') no-repeat center center;
+    background-size: 100% 100%;
+    z-index: -1;
+  }
+@media (max-width: 1366px) {
+    body::before {
+        position: absolute !important;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+  }
+.quiz-wrapper {
+  width: min(680px, 100%);      /* fix: all questions same width */
+  margin: 0 auto;               /* centered on page */
+  display: flex;
+  flex-direction: column;
+  gap: 120px;                    /* space between questions (a little bigger) */
+  border-radius: 28px;
+  padding: 28px;
+  }
+
+  .quiz-container h1 {
+    margin: 0 0 28px;
+    font-size: clamp(2rem, 3vw, 2.5rem);
+    text-align: center;
+    letter-spacing: 0.02em;
+  }
+  .question h1 {
+    text-align: center;
+    display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+  }
+
+  /* Espaçamento e caixa para cada pergunta */
+.question {
+  padding: 28px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.99));
+  box-shadow: 0 8px 20px rgba(15,23,42,0.04);
+  height: 525px;                /* same height for all */
+  min-height: unset;
+  max-height: 640px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  margin-bottom: 0;             /* gap on wrapper handles spacing now */
+}
+
+.options-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 24px;
+flex: 1;                      /* fix: makes grid fill available space evenly */
+align-items: stretch;         /* fix: cards inside stretch to same height */
+}
+
+ .options-grid.options-text-only {
+  align-items: center;          /* don't stretch text-only cards vertically */
+}
+
+ .options-grid.options-text-only .option-card {
+  height: auto !important;
+  min-height: var(--option-height);
+}
+
+ .option-card {
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 14px 28px rgba(15,23,42,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;                 /* fix: fill the grid cell fully */
+} 
+
+  .option-card:hover {
+    box-shadow: 0 18px 36px rgba(15,23,42,0.12);
+    transform: translateY(-2px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .option-image {
+  width: 100%;
+  height: 160px;               /* fixed height to match med/dif layout */
+  position: relative;
+  padding-bottom: 0;           /* remove percentage padding trick */
+  background: #eef2ff;
+  flex-shrink: 0;               /* image area doesn't shrink */
+}
+  .option-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* scale image to fit without cropping */
+    display: block;
+    padding: 12px;
+  }
+
+  .option-card.text-only {
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    min-height: var(--option-height);
+    box-shadow: none;
+    border: none;
+    background: transparent;
+  }
+  .option-card.text-only .answer-button { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px !important;
+    line-height: normal;
+    width: 225px !important;
+    max-width: 100%;
+    padding: 12px 16px;
+    margin: 0;
+    white-space: normal;
+    min-height: var(--answer-height);
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 10px;
+  }
+
+  @media (max-width: 760px) {
+    .option-card.text-only .answer-button {
+      width: 100% !important;
+      border-radius: 0 0 12px 12px;
+    }
+  }
+
+
+  
+
+  /* Ajuste específico para a imagem do Lusovenator */
+  .option-image img.lusove-img {
+    object-fit: cover;
+    object-position: center;
+    padding: 0;
+    background: transparent;
+  }
+  .answer-button {
+    width: calc(100% - 32px);
+    margin: 22px 16px 24px;
+    padding: 14px 18px;
+    height: 80px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    align-content: center;
+    justify-content: center;
+  }
+  .answer-button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+  }
+
+  .option-card.correct {
+   
+    border-color: #16a34a;
+    box-shadow: 0 18px 36px rgba(22,163,74,0.18);
+  }
+
+  .option-card.wrong {
+    border-color: #dc2626;
+    box-shadow: 0 18px 36px rgba(220,38,38,0.18);
+  }
+
+  @media (max-width: 760px) {
+    .options-grid {
+      grid-template-columns: 1fr;
+    }
+    .question {
+      height: auto;
+      min-height: 0;
+      overflow: visible;
+    }
+  }
+
+.button-voltar {
+    position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 999;
+    display: inline-block;
+    padding: 12px 24px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    font-family: 'Dosis', sans-serif;
+  }
+
+.button-voltar:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+  .score-badge {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 999;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  .option-card.text-only.correct {
+  box-shadow: none;
+}
+.option-card.text-only.wrong {
+  box-shadow: none;
+}
+
+.option-card.text-only.correct .answer-button {
+  background: #16a34a;
+}
+.option-card.text-only.wrong .answer-button {
+  background: #dc2626;
+}

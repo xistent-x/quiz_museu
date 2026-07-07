@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../estilos/estilos_quiz_med_dif.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@700&display=swap" rel="stylesheet">
+  <title>Quiz-pessoal</title>
+</head>
+<body>
+
+  <!-- custom popup -->
+  <div id="popup-overlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:9999; align-items:center; justify-content:center;">
+    <div style="background:#fff; border-radius:16px; padding:32px 28px; max-width:380px; width:90%; text-align:center; box-shadow:0 24px 48px rgba(0,0,0,0.2);">
+      <img id="popup-img" src="" alt="" style="width:120px; height:120px; object-fit:contain; display:block; margin:0 auto 16px;">
+      <p id="popup-title" style="margin:0 0 8px; font-size:1.2rem; font-weight:700; color:#111827;"></p>
+      <p id="popup-message" style="margin:0 0 24px; font-size:0.95rem; color:#6b7280; line-height:1.5;"></p>
+      <button id="popup-btn" style="padding:12px 32px; background:#2563eb; color:#fff; border:none; border-radius:999px; font-size:1rem; font-weight:600; cursor:pointer;">Continuar</button>
+    </div>
+  </div>
+
+  <a href="../menu_quizes.html" class="button-voltar">Voltar</a>
+  <div class="score-badge">Respostas: <span class="score-count">0</span> / 8</div>
+
+<div class="quiz-wrapper">
+
+  <!-- PERGUNTA 1 -->
+<section class="question quiz-pessoal" id="problema-imgpequena_q1_pessoal">
+  <h1>Quando trabalhas num projeto, preferes ____</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/primeira_q.png" alt="Pergunta 1">
+  </div>
+  <div class="options-grid">
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="A">
+        Liderar tudo sozinho
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="B">
+        Analisar / pensar estrategicamente
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="C">
+        Adaptar-me à situação
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="F">
+        Inovar com ideias criativas
+      </button>
+    </article>
+  </div>
+</section>
+
+<!-- PERGUNTA 2 -->
+<section class="question quiz-pessoal">
+  <h1>Preferes Comer mais _____</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/segunda_q.png" alt="Pergunta 2">
+  </div>
+  <div class="options-grid">
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="E">
+        Comida saudável / nutritiva
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="D">
+        Comida simples / natural
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="F">
+        Sabores novos / diferentes
+      </button>
+    </article>
+  </div>
+</section>
+
+<!-- PERGUNTA 3 -->
+<section class="question quiz-pessoal" >
+  <h1>Qual  destas características mais te define ____</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/terceira_q.png" alt="Pergunta 3">
+  </div>
+  <div class="options-grid">
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="B">
+        Inteligência
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="C">
+        Lealdade  
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="F">
+        Imaginação  
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="E">
+        Empatia / compaixão
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="D">
+        Tranquilidade
+      </button>
+    </article>
+  </div>
+</section>
+
+<!-- PERGUNTA 4 -->
+<section class="question quiz-pessoal" >
+  <h1>Qual destas qualidades valorizas mais?</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/quarta_q.png" alt="Pergunta 4">
+  </div>
+  <div class="options-grid">
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="A">
+        Coragem
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="B">
+        Inteligência
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="F">
+        Criatividade
+      </button>
+    </article>
+
+  <article class="option-card text-only">
+    <button type="button" class="answer-button answer-button_pessoal" data-choice="E">
+      Paciência / compreensão
+    </button>
+  </article>
+
+  </div>
+
+
+</section>
+
+<!-- PERGUNTA 5 -->
+<section class="question quiz-pessoal" > 
+  <h1>Quando aparece um problema difícil ____</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/quinta_q.png" alt="Pergunta 5">
+  </div>
+  <div class="options-grid">
+    <article class="option-card text-only option-card text-only_oneline">
+        <button type="button" class="answer-button answer-button_pessoal" data-choice="A">
+        Enfrento-o
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="D">
+        Tento manter a calma 
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="C">
+        Adapto-me e procuro outra abordagem
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="B">
+        Analiso todas as opções antes de decidir
+      </button>
+    </article>
+  </div>
+</section>
+
+<!-- PERGUNTA 6 -->
+<section class="question quiz-pessoal" >
+  <h1>Qual destes locais gostarias mais de explorar?</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/sexta_q.png" alt="Pergunta 6">
+  </div>
+  <div class="options-grid">
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="E">
+        Uma montanha
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="C">
+        Um lugar para correr e explorar
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="D">
+          Um local tranquilo
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="F">
+          Um lugar de culturas e descobertas
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="A">
+          Uma aventura radical
+      </button>
+    </article>
+  </div>
+</section>
+
+<!-- PERGUNTA 7 -->
+<section class="question quiz-pessoal">
+  <h1>És introvertido(a) ou extrovertido(a)?</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/primeira_q.png" alt="Pergunta 7">
+  </div>
+  <div class="options-grid">
+    <article class="option-card text-only option-card text-only_oneline">
+     <button type="button" class="answer-button answer-button_pessoal" data-choice="B,D">
+          Introvertido(a)
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="C,E">
+        Ambivertido
+      </button>
+    </article>
+
+    <article class="option-card text-only option-card text-only_oneline">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="A,F">
+        Extrovertido(a) 
+      </button>
+    </article>
+  </div>  
+</section>
+
+<!-- PERGUNTA 8 -->
+<section class="question quiz-pessoal">
+  <h1>Tens muitos amigos?</h1>
+  <div class="question-image-pessoal">
+    <img src="../img/quiz_pessoal_imgs/quarta_q.png" alt="Pergunta 8">
+  </div>
+  <div class="options-grid">
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="C">
+        Sim e gostamos de explorar
+      </button>
+    </article>
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="A">
+        Tenho amigos leais e de confiança
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="B">
+        Tenho alguns amigos
+      </button>
+    </article>
+
+    <article class="option-card text-only"> 
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="E">
+        Prefiro ter poucos amigos, mas muito próximos
+      </button>
+    </article>
+
+    <article class="option-card text-only">
+      <button type="button" class="answer-button answer-button_pessoal" data-choice="D">
+        Prefiro estar sozinho às vezes
+      </button>
+    </article>
+  </div>  
+</section>
+</div>
+  <script>
+  const tally = { A: 0, B: 0, C: 0, D: 0, E: 0, F: 0 };
+  const choiceHistory = [];              // ← added: was missing entirely
+  let answeredCount = 0;
+  const totalQuestions = document.querySelectorAll('.question').length;
+  const scoreCount = document.querySelector('.score-count');
+
+  const maxPossible = { A: 0, B: 0, C: 0, D: 0, E: 0, F: 0 };
+  document.querySelectorAll('.answer-button').forEach((button) => {
+    button.dataset.choice.split(',').forEach((choice) => {
+      maxPossible[choice.trim()] += 1;
+    });
+  });
+
+  const overlay = document.getElementById('popup-overlay');
+  const popupTitle = document.getElementById('popup-title');
+  const popupMessage = document.getElementById('popup-message');
+  const popupBtn = document.getElementById('popup-btn');
+  const popupImg = document.getElementById('popup-img');
+
+  function showPopup(title, message, imgSrc, onClose) {
+    popupTitle.textContent = title;
+    popupMessage.innerHTML = message;
+    if (imgSrc) {
+      popupImg.src = imgSrc;
+      popupImg.style.display = 'block';
+    } else {
+      popupImg.style.display = 'none';
+    }
+    popupBtn.onclick = () => {
+      overlay.style.display = 'none';
+      if (onClose) onClose();
+    };
+    overlay.style.display = 'flex';
+  }
+
+  function goToMenu() {
+    window.location.href = '../menu_quizes.html';
+  }
+
+  const RESULTS = {
+    A: { title: '🦖 Torvossauros gurneyi', img: "../img/torvo.png",
+         message: 'És corajoso, confiante e gostas de liderar. Enfrentas desafios sem medo e tens uma personalidade forte.',
+         oferta: "Por 1€ compra o teu certificado Torvossauros" },
+    B: { title: '🦕 Lourinhanosaurus antunesi', img: "../img/lourinhanosaurus.png",
+         message: 'És uma pessoa curiosa, atenta. Gostas de resolver problemas com a tua mega inteligência.',
+         oferta: "Por 1€ compra o teu certificado Lourinhanosaurus" },
+    C: { title: '🏃 Hesperonyx martinhotomasorum', img: "../img/Hesperonyx.png",
+         message: "És leal, seguro e estás sempre a pensar nos teus amigos.",
+         oferta: "Por 1€ compra o teu certificado Hesperonyx" },
+    D: { title: '🦴 Miragaia longicollum', img: "../img/miragaia.png",
+         message: "Valorizas o teu espaço pessoal, mas também aprecias a companhia dos outros.",
+         oferta: "Por 1€ compra o teu certificado Miragaia" },
+    E: { title: '🦕 Supersaurus lourinhanensis', img: "../img/supersaurus.png",
+         message: 'És uma pessoa simpática, calma e tens um coração enorme. Gostas da natureza e de fazer atividades ao ar livre.',
+         oferta: "Por 1€ compra o teu certificado Supersaurus" },
+    F: { title: '🐉 Lusognathus almadrava', img: "../img/Lusognathus Almadrava.png",
+         message: 'És um espírito livre, também és uma pessoa curiosa e estás sempre a explorar novos horizontes. Gostas de viajar e conhecer outros países pelo mundo',
+         oferta: "Por 1€ compra o teu certificado Lusognathus" }
+  };
+
+  function finishQuiz() {
+    const highest = Math.max(...Object.values(tally));
+    const winners = Object.keys(tally).filter(key => tally[key] === highest);
+
+    let winner = winners[0];
+    for (let i = choiceHistory.length - 1; i >= 0; i--) {
+      if (winners.includes(choiceHistory[i])) {
+        winner = choiceHistory[i];
+        break;
+      }
+    }
+
+    const percent = Math.round((tally[winner] / maxPossible[winner]) * 100);
+    setTimeout(() => {
+      showPopup(
+        RESULTS[winner].title + ` (${percent}%)`,
+        RESULTS[winner].message +
+        '<br><br><span style="font-size:1.2rem;font-weight:700;color:#111827;">' + RESULTS[winner].oferta + '</span>',
+        RESULTS[winner].img,
+        goToMenu
+      );
+    }, 300);
+  }
+
+  function scrollToNextQuestion(currentQuestion) {
+    const next = currentQuestion.nextElementSibling;
+    if (next && next.classList.contains('question')) {
+      next.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  document.querySelectorAll('.question').forEach((question) => {
+    const buttons = question.querySelectorAll('.answer-button');
+    let answered = false;
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', (event) => {
+        event.stopPropagation();
+        if (answered) return;
+        answered = true;
+        answeredCount += 1;
+        scoreCount.textContent = answeredCount;
+
+        const choices = button.dataset.choice.split(",");   // ← added back: this line had been deleted
+        choices.forEach(choice => {
+          const c = choice.trim();
+          tally[c] += 1;
+          choiceHistory.push(c);
+        });                                                  // ← the stray extra "});" that was here is removed
+
+        question.querySelectorAll('.option-card').forEach(c => c.classList.remove('selected'));
+        button.closest('.option-card').classList.add('selected');
+        buttons.forEach(btn => btn.disabled = true);
+
+        scrollToNextQuestion(question);
+
+        if (answeredCount === totalQuestions) {
+          finishQuiz();
+        }
+      });
+
+      const card = button.closest('.option-card');
+      if (card) card.addEventListener('click', () => button.click());
+    });
+  });
+
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  window.addEventListener('load', () => {
+    const firstQuestion = document.querySelector('.question');
+    if (firstQuestion) {
+      firstQuestion.scrollIntoView({ behavior: 'auto', block: 'center' });
+    }
+  });
+</script>
+</body>
+</html>

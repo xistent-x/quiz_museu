@@ -1,0 +1,102 @@
+html {
+    height: 100%;
+    margin: 0;
+    background: radial-gradient(circle at center, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.0) 40%, rgba(0,0,0,0.45) 100%), #f4f7fd url('../img/fundo_menu_quiz.png') no-repeat center center fixed;
+    background-size: 100% 100%;
+    overflow: hidden;  
+
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Dosis', sans-serif;
+    background: transparent;
+    padding: 20px;  /* ← Add padding for mobile */
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 20px 100px;
+    border-radius: 15px;
+    box-shadow: 0 10px 24px rgba(0, 91, 235, 0.16);
+    max-width: 700px;  /* ← Changed from min-width to max-width */
+    width: 100%;  /* ← Add this */
+    background: white url("../img/banners_curiosidades/bg_banner_curiosidad.png");
+    background-size: 100% 100%;
+    top:50%;
+
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.titulo {
+    text-align: center;
+}
+
+.titulo span {
+    padding: 21px 15px 5px;
+    display: inline-block;
+    font-size: clamp(24px, 5vw, 30px);  /* ← Responsive font size */
+    font-weight: 700;
+    color: #000000;
+    border-bottom: 5px solid blue;
+    border-radius: 5px;
+}
+
+.but_menus {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.95rem 1.75rem;
+    min-width: 180px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #1e21cc 0%, #008cff 100%);
+    border: 2px solid #000000;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    box-shadow: 0 10px 24px rgba(0, 91, 235, 0.16);
+}
+
+.but_menus:hover,
+.but_menus:focus {
+    background: linear-gradient(135deg, #0056D6 0%, #003EA4 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(0, 91, 235, 0.24);
+}
+
+.but_menus:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 14px rgba(0, 91, 235, 0.2);
+}
+
+/* Remove the problematic media query entirely */
+@media (max-width: 768px) {
+    .container {
+        max-width: 95%;
+        padding: 30px 15px 80px;
+    }
+
+    .titulo span {
+        font-size: 22px;
+    }
+
+    .but_menus {
+        min-width: 160px;
+        padding: 0.8rem 1.5rem;
+    }
+}
